@@ -1,0 +1,10 @@
+{
+  "seed": 7,
+  "days": 120,
+  "lead_time": 3,
+  "burn_in": 14,
+  "shock_start": 40,
+  "shock_end": 55,
+  "demand_increase": 10,
+  "receipt_delay": 3
+}

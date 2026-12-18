@@ -1,0 +1,13 @@
+{
+  "seed": 1201,
+  "days": 36,
+  "lead_time": 3,
+  "burn_in": 15,
+  "shock_start": 18,
+  "shock_end": 24,
+  "demand_increase": 10,
+  "receipt_delay": 3,
+  "replications": 3,
+  "reference_model": "naive",
+  "models": ["naive", "sklearn_ridge"]
+}

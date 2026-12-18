@@ -1,0 +1,16 @@
+name: Reproduction or correctness issue
+description: Report a benchmark or simulation result you could not reproduce.
+body:
+  - type: textarea
+    id: evidence
+    attributes:
+      label: Minimal synthetic reproduction
+      description: Include version, Python, commands and configuration. Omit private data.
+    validations:
+      required: true
+  - type: textarea
+    id: expectation
+    attributes:
+      label: Expected and observed result
+    validations:
+      required: true
